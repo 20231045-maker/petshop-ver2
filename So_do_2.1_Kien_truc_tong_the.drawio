@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="Electron" agent="Mozilla/5.0" version="21.6.8" type="device">
+  <diagram id="diag_2_1" name="2.1 Kiến trúc phân tầng">
+    <mxGraphModel dx="1422" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="920" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="header" value="&amp;lt;b style='font-size:16px;'&amp;gt;SƠ ĐỒ KIẾN TRÚC HỆ THỐNG PHÂN TẦNG TÍCH HỢP TÁC NHÂN&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:11px;'&amp;gt;Hệ Thống Website Cửa Hàng Thú Cưng &amp;amp; Phụ Kiện Pet Hakai • Đề Tài KTPM Nhóm 16&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="920" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="actors_box" value="&amp;lt;b style='font-size:12px;'&amp;gt;TẦNG TÁC NHÂN NGƯỜI DÙNG (ACTORS / ROLES)&amp;lt;/b&amp;gt;" style="swimlane;whiteSpace=wrap;html=1;startSize=26;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="85" width="600" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_1" value="&amp;lt;b&amp;gt;Khách Hàng (Customer)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Đăng ký, mua hàng, thanh toán VietQR&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="15" y="35" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_2" value="&amp;lt;b&amp;gt;Khách Vãng Lai (Guest)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Duyệt catalog, tìm kiếm, chat AI&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="210" y="35" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_3" value="&amp;lt;b&amp;gt;Quản Trị Viên (Admin)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Quản trị hệ thống &amp;amp; Audit Log&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="405" y="35" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_4" value="&amp;lt;b&amp;gt;Nhân Viên Kho / Bán Hàng&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Quản lý tồn kho, đóng gói đơn&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="15" y="75" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_5" value="&amp;lt;b&amp;gt;Bác Sĩ Thú Y / Chăm Sóc&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Cập nhật tiêm phòng, sức khỏe pet&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="210" y="75" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_6" value="&amp;lt;b&amp;gt;Trợ Lý Ảo AI (Gemini Agent)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Tư vấn tự động, nạp CSDL kho 24/7&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=left;spacingLeft=8;fontSize=10;" vertex="1" parent="actors_box">
+          <mxGeometry x="405" y="75" width="180" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="lbl_gui" value="&amp;lt;b&amp;gt;Tương tác người dùng (Web GUI) ↓ | ↑ Hiển thị giao diện &amp;amp; Kết quả&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="180" y="207" width="330" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_pres" value="&amp;lt;b style='font-size:13px;'&amp;gt;TẦNG TRÌNH DIỄN&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(PRESENTATION LAYER - HTML5 / TAILWIND CSS / JAVASCRIPT AJAX)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="235" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_ctrl" value="&amp;lt;b style='font-size:13px;'&amp;gt;TẦNG ĐIỀU HƯỚNG &amp;amp; TIẾP NHẬN&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(CONTROLLER LAYER - FLASK BLUEPRINTS DISPATCHER)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_svc" value="&amp;lt;b style='font-size:13px;'&amp;gt;TẦNG NGHIỆP VỤ&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(SERVICE / BUSINESS LOGIC LAYER)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="445" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_dao" value="&amp;lt;b style='font-size:13px;'&amp;gt;TẦNG TRUY XUẤT DỮ LIỆU&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(DATA ACCESS LAYER - SQLALCHEMY ORM &amp;amp; REPOSITORY)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="550" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_model" value="&amp;lt;b style='font-size:13px;'&amp;gt;TẦNG THỰC THỂ DỮ LIỆU&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(MODEL / ENTITY LAYER - 8 ORM MODELS: USER, PET, PRODUCT, ORDER,...)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="655" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="lay_db" value="&amp;lt;b style='font-size:13px;'&amp;gt;CƠ SỞ DỮ LIỆU&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(DATABASE TIER - SQLITE 3 DEV/TEST &amp;amp; POSTGRESQL PRODUCTION)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="600" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_1" value="Yêu cầu ↓ | ↑ Phản hồi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="270" y="305" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_2" value="Yêu cầu ↓ | ↑ Phản hồi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="270" y="410" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_3" value="Yêu cầu ↓ | ↑ Phản hồi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="270" y="515" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_4" value="Yêu cầu ↓ | ↑ Phản hồi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="270" y="620" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="arr_5" value="Yêu cầu ↓ | ↑ Phản hồi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="270" y="725" width="140" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross_box" value="&amp;lt;b style='font-size:12px;'&amp;gt;TRỤC AN NINH &amp;amp; BỔ TRỢ&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:10px;'&amp;gt;(CROSS-CUTTING CONCERNS)&amp;lt;/span&amp;gt;" style="swimlane;whiteSpace=wrap;html=1;startSize=40;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;align=center;" vertex="1" parent="1">
+          <mxGeometry x="665" y="235" width="295" height="590" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_1" value="&amp;lt;b style='font-size:11px;'&amp;gt;Audit Log &amp;amp; Kiểm toán&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;RequestLogger (Ghi vết IP, thời gian, mã ORD)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="50" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_2" value="&amp;lt;b style='font-size:11px;'&amp;gt;Quản lý kết nối CSDL&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;SQLAlchemy Engine (Connection Pool, ACID Unit of Work)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="140" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_3" value="&amp;lt;b style='font-size:11px;'&amp;gt;Mã hóa &amp;amp; Xác thực&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Scrypt Password Hash &amp;amp; Ma trận RBAC 3 vai trò&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="230" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_4" value="&amp;lt;b style='font-size:11px;'&amp;gt;Tích hợp Cổng thanh toán &amp;amp; AI&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;VietQR Napas247 MB Bank &amp;amp; Google Gemini AI SDK&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="320" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_5" value="&amp;lt;b style='font-size:11px;'&amp;gt;Kiểm định dữ liệu (Validation)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;ValidationUtil (Check stock &amp;gt;= 0, price &amp;gt; 0, email RFC)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="410" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cc_6" value="&amp;lt;b style='font-size:11px;'&amp;gt;Giao diện &amp;amp; Thành phần UI&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;TailwindCSS UI, Stepper Timeline &amp;amp; Floating Chat AI&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="cross_box">
+          <mxGeometry x="15" y="500" width="265" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer_note" value="&amp;lt;b&amp;gt;Ghi chú kiến trúc:&amp;lt;/b&amp;gt; Các tác nhân người dùng tương tác thông qua Tầng Trình diễn (Web UI TailwindCSS), mọi luồng dữ liệu đều được phân quyền RBAC chặt chẽ.&amp;lt;br&amp;gt;Các tầng nghiệp vụ và truy xuất dữ liệu độc lập, được bảo vệ và kiểm soát liên tục thông qua Trục An ninh &amp;amp; Bổ trợ (Scrypt, Transaction ACID, Gemini AI, VietQR)." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="840" width="920" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_act_lbl" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="actors_box" target="lbl_gui">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lbl_pres" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1" source="lbl_gui" target="lay_pres">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lay_cc" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;startArrow=classic;endArrow=classic;" edge="1" parent="1" source="lay_svc" target="cross_box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

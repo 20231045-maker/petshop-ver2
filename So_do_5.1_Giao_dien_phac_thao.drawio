@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="Electron" agent="Mozilla/5.0" version="21.6.8" type="device">
+  <diagram id="diag_5_1" name="5.1 Giao diện phác thảo Wireframe">
+    <mxGraphModel dx="1422" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="960" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="browser_frame" value="" style="shape=mxgraph.mockup.containers.browserWindow;mainText=https://pethakai.vn/home;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1120" height="920" as="geometry"/>
+        </mxCell>
+        <mxCell id="top_bar" value="&amp;lt;span style='font-size:10px;'&amp;gt;🎉 &amp;lt;b&amp;gt;CHÍNH SÁCH PET HAKAI:&amp;lt;/b&amp;gt; Miễn phí vận chuyển toàn quốc cho đơn từ 5.000.000₫ | Hotline bảo hành y tế 24/7: &amp;lt;b&amp;gt;0988.123.456&amp;lt;/b&amp;gt;&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="1120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="navbar" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="118" width="1120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_logo" value="&amp;lt;b style='font-size:15px;'&amp;gt;🐾 PET HAKAI&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;fontFamily=Helvetica;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="60" y="130" width="140" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_search" value="🔍 Tìm kiếm bé cún, mèo cưng, thức ăn, phụ kiện..." style="shape=mxgraph.mockup.forms.searchBox;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontFamily=Helvetica;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="230" y="130" width="360" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_species" value="Danh mục Loài ▾" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="610" y="130" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_cart" value="🛒 Giỏ hàng (2)" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="750" y="130" width="110" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_user" value="👤 Nguyễn Văn A ▾" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="880" y="130" width="130" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="nav_admin_btn" value="⚙ Admin" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="130" width="90" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="hero_box" value="&amp;lt;b style='font-size:16px;'&amp;gt;ĐÓN THÚ CƯNG THUẦN CHỦNG – TẶNG GÓI BẢO HÀNH Y TẾ TOÀN DIỆN&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:11px;'&amp;gt;100% Thú cưng đã được tiêm phòng 2 mũi vắc-xin &amp;amp; sổ giun định kỳ. Miễn phí ship toàn quốc từ 5M.&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="195" width="1080" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="btn_hero_explore" value="&amp;lt;b&amp;gt;Xem Danh Mục Thú Cưng →&amp;lt;/b&amp;gt;" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="380" y="260" width="190" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="btn_hero_ai" value="💬 Trò chuyện cùng AI Gemini" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="590" y="260" width="190" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_1" value="🐕 Chó Cảnh (45)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_2" value="🐈 Mèo Thuần Chủng (38)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="245" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_3" value="🦜 Chim Cảnh (15)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="430" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_4" value="🐹 Thú Nhỏ / Hamster (22)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="615" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_5" value="🍖 Thức Ăn Dinh Dưỡng (120)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="800" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="cat_6" value="🎾 Phụ Kiện &amp; Y Tế (85)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="985" y="320" width="155" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="sec_heading" value="&amp;lt;b style='font-size:13px;'&amp;gt;DANH SÁCH BÉ CƯNG NỔI BẬT ĐANG TÌM CHỦ (10 BÉ / TRANG)&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="60" y="375" width="500" height="25" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_1" value="&amp;lt;b style='font-size:12px;'&amp;gt;Bé Corgi Pembroke Vàng Trắng&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9.5px;'&amp;gt;• 2 tháng tuổi | Giống Đực&amp;lt;br&amp;gt;• &amp;lt;b&amp;gt;[V]&amp;lt;/b&amp;gt; Đã tiêm phòng mũi 2 &amp;amp; sổ giun&amp;lt;br&amp;gt;• Sức khỏe bảo hành y tế 30 ngày&amp;lt;/span&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b style='font-size:13px;'&amp;gt;8.500.000 ₫&amp;lt;/b&amp;gt; &amp;lt;span style='color:green;font-size:9px;'&amp;gt;(Freeship)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=left;spacingLeft=10;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="410" width="250" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_1_btn_det" value="Chi tiết" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;" vertex="1" parent="1">
+          <mxGeometry x="75" y="550" width="95" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_1_btn_add" value="+ Thêm giỏ" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="180" y="550" width="115" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_2" value="&amp;lt;b style='font-size:12px;'&amp;gt;Bé Mèo Anh Lông Ngắn Bicolor&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9.5px;'&amp;gt;• 2.5 tháng tuổi | Giống Cái&amp;lt;br&amp;gt;• &amp;lt;b&amp;gt;[V]&amp;lt;/b&amp;gt; Đã tiêm phòng dại &amp;amp; 3 bệnh&amp;lt;br&amp;gt;• Thuần chủng có giấy chứng nhận&amp;lt;/span&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b style='font-size:13px;'&amp;gt;6.200.000 ₫&amp;lt;/b&amp;gt; &amp;lt;span style='color:green;font-size:9px;'&amp;gt;(Freeship)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=left;spacingLeft=10;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="335" y="410" width="250" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_2_btn_det" value="Chi tiết" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;" vertex="1" parent="1">
+          <mxGeometry x="350" y="550" width="95" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_2_btn_add" value="+ Thêm giỏ" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="455" y="550" width="115" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_3" value="&amp;lt;b style='font-size:12px;'&amp;gt;Bé Poodle Tiny Nâu Đỏ&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9.5px;'&amp;gt;• 2 tháng tuổi | Giống Đực&amp;lt;br&amp;gt;• &amp;lt;b&amp;gt;[V]&amp;lt;/b&amp;gt; Ăn hạt tốt, lanh lợi&amp;lt;br&amp;gt;• Tặng kèm bộ phụ kiện sơ sinh&amp;lt;/span&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b style='font-size:13px;'&amp;gt;5.500.000 ₫&amp;lt;/b&amp;gt; &amp;lt;span style='color:green;font-size:9px;'&amp;gt;(Freeship)&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=left;spacingLeft=10;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="610" y="410" width="250" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_3_btn_det" value="Chi tiết" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;" vertex="1" parent="1">
+          <mxGeometry x="625" y="550" width="95" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_3_btn_add" value="+ Thêm giỏ" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="730" y="550" width="115" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_4" value="&amp;lt;b style='font-size:12px;'&amp;gt;Hạt Royal Canin Puppy 3kg&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9.5px;'&amp;gt;• Xuất xứ: Pháp | HSD 2027&amp;lt;br&amp;gt;• Tồn kho: &amp;lt;b&amp;gt;45 gói&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;• Dành cho chó con dưới 10 tháng&amp;lt;/span&amp;gt;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;b style='font-size:13px;'&amp;gt;480.000 ₫&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=left;spacingLeft=10;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="885" y="410" width="255" height="175" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_4_btn_det" value="Chi tiết" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=9.5;" vertex="1" parent="1">
+          <mxGeometry x="900" y="550" width="95" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="card_4_btn_add" value="+ Thêm giỏ" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=9.5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="550" width="115" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="track_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="605" width="525" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="track_title" value="&amp;lt;b&amp;gt;TRA CỨU TIẾN ĐỘ ĐƠN HÀNG (STEPPER TIMELINE 4 BƯỚC)&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontFamily=Helvetica;align=left;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="75" y="615" width="490" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="track_input" value="Mã đơn: ORD-20260914-XXXX" style="shape=mxgraph.mockup.forms.searchBox;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontFamily=Helvetica;fontSize=10;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="75" y="642" width="320" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="track_btn" value="Tra cứu ngay 🔍" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="405" y="642" width="160" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="track_stepper" value="&amp;lt;span style='font-size:9.5px;'&amp;gt;[1. Chờ xử lý] ──&amp;gt; [2. Đã thanh toán] ──&amp;gt; &amp;lt;b&amp;gt;[3. Đang giao hàng] (HIỆN TẠI)&amp;lt;/b&amp;gt; ──&amp;gt; [4. Hoàn tất]&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontFamily=Helvetica;align=left;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="75" y="680" width="490" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr_box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="610" y="605" width="530" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr_title" value="&amp;lt;b&amp;gt;CỔNG THANH TOÁN CHUYỂN KHOẢN VIETQR MB BANK&amp;lt;/b&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontFamily=Helvetica;align=left;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="625" y="615" width="490" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr_code_box" value="[MÃ VIETQR ĐỘNG
+NAPAS247]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="625" y="640" width="120" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr_info" value="&amp;lt;span style='font-size:9.5px;'&amp;gt;• Ngân hàng: &amp;lt;b&amp;gt;MB Bank (Quân Đội)&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;• Số TK: &amp;lt;b&amp;gt;0988xxxxxxx&amp;lt;/b&amp;gt; | Chủ TK: PET HAKAI SHOP&amp;lt;br&amp;gt;• Số tiền tự động điền: &amp;lt;b&amp;gt;8.500.000 ₫&amp;lt;/b&amp;gt;&amp;lt;br&amp;gt;• Nội dung CK: &amp;lt;b&amp;gt;ORD-20260914-A1B2&amp;lt;/b&amp;gt;&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontFamily=Helvetica;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="755" y="638" width="260" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="qr_confirm_btn" value="Xác nhận đã chuyển" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="650" width="110" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai_dialog" value="" style="shape=mxgraph.mockup.containers.dialog;whiteSpace=wrap;html=1;mainText=💬 Trợ lý AI Gemini 24/7;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="780" y="650" width="360" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai_msg1" value="&amp;lt;span style='font-size:9.5px;'&amp;gt;🐾 &amp;lt;b&amp;gt;AI Gemini:&amp;lt;/b&amp;gt; Dạ em chào anh A! Cửa hàng Pet Hakai vừa về đàn Corgi vàng trắng 2 tháng tuổi đã tiêm 2 mũi vắc-xin rất khỏe mạnh ạ. Anh có muốn xem ảnh không ạ?&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#82b366;fontFamily=Helvetica;align=left;spacingLeft=8;spacingTop=4;" vertex="1" parent="1">
+          <mxGeometry x="795" y="700" width="330" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_msg" value="&amp;lt;span style='font-size:9.5px;'&amp;gt;👤 &amp;lt;b&amp;gt;Bạn:&amp;lt;/b&amp;gt; Có bé Corgi nào giá dưới 9 triệu không shop?&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;fontFamily=Helvetica;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="820" y="755" width="305" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai_input" value="Nhập câu hỏi tư vấn thú cưng..." style="shape=mxgraph.mockup.forms.searchBox;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontFamily=Helvetica;fontSize=9.5;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="795" y="795" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="ai_send_btn" value="Gửi ➤" style="shape=mxgraph.mockup.buttons.button;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;fontFamily=Helvetica;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="795" width="65" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="&amp;lt;b&amp;gt;PET HAKAI - CỬA HÀNG THÚ CƯNG &amp;amp; PHỤ KIỆN UY TÍN SỐ 1&amp;lt;/b&amp;gt; | Hotline: 0988.xxx.xxx | Địa chỉ: Bắc Ninh &amp;amp; Hà Nội&amp;lt;br&amp;gt;&amp;lt;span style='font-size:9px;'&amp;gt;Chính sách bảo hành sức khỏe y tế 30 ngày • 100% Thuần chủng có sổ tiêm • Miễn phí vận chuyển từ 5.000.000₫&amp;lt;/span&amp;gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#000000;strokeWidth=1.2;fontFamily=Helvetica;align=center;verticalAlign=middle;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="885" width="1120" height="45" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
